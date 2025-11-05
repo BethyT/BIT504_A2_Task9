@@ -1,0 +1,9 @@
+
+public class TaskNineCode {
+
+	public static void main(String[] args) {
+		System.out.println("This is task 9 of assessment 2");
+
+	}
+
+}
